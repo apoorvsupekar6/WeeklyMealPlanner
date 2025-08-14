@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.build/
+.dist/
+*.egg
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# Packaging
+build/
+dist/
+wheelhouse/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage*
+htmlcov/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Node / Angular
+angular/**/node_modules/
+angular/**/dist/
+angular/**/.angular/cache/
+angular/**/coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tmp
